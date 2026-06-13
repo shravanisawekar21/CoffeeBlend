@@ -1,0 +1,83 @@
+.container{
+    display:flex;
+    justify-content: space-between;
+    padding: 10px;
+    border: 2px solid blueviolet;
+}
+
+div{
+    box-sizing: border-box;
+
+}
+
+.box{
+    width: 48%;
+    height: 400px;
+    border: 2px solid black;
+}
+
+h4, p{
+    font-family: consolas, sans-serif;
+}
+
+.big{
+    background-image: url("../Images/pexels-ifreestock-585753.jpg");
+}
+
+.small{
+    background-image: url("../Images/pexels-ifreestock-585753-2.jpg");
+}
+
+.br-rx{
+    background-repeat: repeat-x;
+}
+
+.br-ry{
+    background-repeat: repeat-y;
+}
+
+.br-nr{
+    background-repeat: no-repeat;
+}
+
+.bs-c{
+    background-size: cover;
+}
+
+.bs-co{
+    background-size: contain;
+}
+
+.bs-100{
+    background-size: 100% 100%;
+}
+
+.bs-cu{
+    background-size: 300px 100px;
+}
+
+.bp-l{
+    background-position: left;
+}
+
+.bp-c{
+    background-position: center;
+}
+
+.bp-r{
+    background-position: right;
+}
+
+.bp-t{
+    background-position: top;
+}
+
+.bp-b{
+    background-position: bottom;
+}
+
+.bg-std{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
